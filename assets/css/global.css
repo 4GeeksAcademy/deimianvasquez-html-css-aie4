@@ -1,0 +1,85 @@
+/*
+   Variables globales de color.
+   Se usan con var(...) para mantener consistencia visual.
+*/
+:root {
+    --rojo: #e53935;          /* Color primario rojo */
+    --naranja: #fb8c00;       /* Color secundario naranja */
+    --negro: #121212;         /* Color principal de texto */
+    --negro-suave: #2a2a2a;   /* Variante de negro para posibles detalles */
+    --fondo: #f7f7f7;         /* Color base del fondo de la pagina */
+}
+
+/*
+   Estilos base del documento.
+*/
+body {
+    margin: 0; /* Quita el margen por defecto del navegador */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Fuente principal */
+    background: var(--fondo); /* Aplica el color de fondo global */
+    color: var(--negro); /* Color de texto base en toda la pagina */
+}
+
+/*
+   Barra de navegacion superior.
+*/
+nav {
+    background: linear-gradient(120deg, var(--rojo), var(--naranja)); /* Fondo en degradado rojo-naranja */
+    padding: 0.9rem 1rem; /* Espacio interno vertical y horizontal */
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18); /* Sombra para dar profundidad */
+}
+
+/*
+   Lista del menu dentro del nav.
+*/
+nav ul {
+    list-style: none; /* Quita los puntos de la lista desordenada */
+    margin: 0; /* Elimina margen externo por defecto */
+    padding: 0; /* Elimina relleno interno por defecto */
+    display: flex; /* Coloca los items en fila */
+    gap: 0.8rem; /* Espacio entre items del menu */
+    flex-wrap: wrap; /* Permite salto de linea en pantallas pequenas */
+}
+
+/*
+   Enlaces del menu.
+*/
+nav a {
+    text-decoration: none; /* Quita el subrayado del enlace */
+    color: var(--negro); /* Texto oscuro para contraste */
+    font-weight: 700; /* Negrita para mejorar legibilidad */
+    background: rgba(255, 255, 255, 0.82); /* Fondo blanco semitransparente */
+    border: 1px solid rgba(0, 0, 0, 0.08); /* Borde sutil */
+    border-radius: 999px; /* Forma tipo pastilla */
+    padding: 0.45rem 0.85rem; /* Espaciado interno del boton-enlace */
+    display: inline-block; /* Permite padding y mejor control de caja */
+    transition: transform 0.2s ease, background-color 0.2s ease; /* Animacion suave en hover */
+}
+
+/*
+   Estado hover de enlaces del menu.
+*/
+nav a:hover {
+    background: #ffffff; /* Aumenta contraste al pasar el mouse */
+    transform: translateY(-1px); /* Efecto de elevacion ligera */
+}
+
+/*
+   Contenedor principal del contenido.
+*/
+main {
+    padding: 1.25rem 1rem; /* Espaciado interno de lectura */
+    max-width: 980px; /* Limita ancho para mejor legibilidad */
+    margin: 0 auto; /* Centra horizontalmente el bloque */
+}
+
+/*
+   Imagen/banner de tecnologias en home.
+*/
+.tech-banner {
+    width: 100%; /* Ocupa el ancho disponible del contenedor */
+    max-width: 900px; /* Limita su ancho maximo para no verse gigante */
+    height: auto; /* Mantiene proporcion original de la imagen */
+    display: block; /* Evita espacio inline y facilita centrado */
+    margin: 0 auto 1rem; /* Centra horizontal y agrega separacion inferior */
+}
